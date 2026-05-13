@@ -1,0 +1,32 @@
+{
+  "raw": {
+    "patient_id": "show",
+    "name": "show",
+    "ssn": "show",
+    "diagnosis": "show",
+    "treatment": "show",
+    "amount": "show",
+    "hospital": "show",
+    "timestamp": "show"
+  },
+  "masked": {
+    "patient_id": "show",
+    "name": "mask",
+    "ssn": "mask",
+    "diagnosis": "hide",
+    "treatment": "hide",
+    "amount": "show",
+    "hospital": "show",
+    "timestamp": "show"
+  },
+  "transactional": {
+    "patient_id": "show",
+    "name": "show",
+    "ssn": "show",
+    "diagnosis": "hide",
+    "treatment": "hide",
+    "amount": "show",
+    "hospital": "show",
+    "timestamp": "show"
+  }
+}
